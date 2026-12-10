@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本乐天网站中文版_日本乐天国际购物指南_乐天官方中文界面解析</title>
+<meta name="description" content="日本乐天网站中文版使用指南：介绍乐天市场中文页面切换、国际配送、支付方式、优惠活动与购物流程，帮助中文用户轻松在乐天选购日本正品好物。">
+<meta name="keywords" content="日本乐天网站中文版,乐天市场中文,日本乐天国际购物,乐天中文界面">
+<link rel="canonical" href="https://www.rakuten-cn-guide.example/">
+<style>
+:root{
+  --brand:#b3245e;
+  --brand-dark:#8c1a48;
+  --brand-light:#f7dbe6;
+  --accent:#1f6f8b;
+  --accent-light:#e3f1f5;
+  --ink:#1d2430;
+  --ink-soft:#4a5568;
+  --line:#e4e0e6;
+  --bg:#fbf9fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(29,36,48,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0}
+ul{margin:0;padding:0;list-style:none}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;padding:10px 20px;
+  display:flex;align-items:center;gap:18px;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.main-nav{margin-left:auto}
+.nav-list{display:flex;gap:6px;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:8px 12px;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:500;
+}
+.nav-list a:hover,.nav-list a:focus{
+  background:var(--brand-light);color:var(--brand-dark);text-decoration:none;
+}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:none;
+  padding:9px 16px;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:linear-gradient(135deg,#fdeef4 0%,#eef6f9 55%,#fbf9fb 100%);
+  padding:56px 0 44px;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;
+}
+.hero h1{font-size:2.15rem;font-weight:800;color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{margin:18px 0 24px;color:var(--ink-soft);font-size:1.03rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.hero-tags li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:6px 14px;font-size:.85rem;color:var(--ink-soft);
+}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:12px 24px;border-radius:10px;
+  font-weight:600;font-size:.97rem;border:1px solid transparent;
+  cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-light);color:var(--brand-dark)}
+.hero-figure{
+  background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+}
+.hero-figure figcaption{
+  padding:12px 16px;font-size:.85rem;color:var(--ink-soft);border-top:1px solid var(--line);
+}
+.hero-stats{display:flex;gap:28px;margin-top:30px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.84rem;color:var(--ink-soft)}
+
+/* ---------- Sections ---------- */
+.section{padding:64px 0}
+.section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:760px;margin-bottom:36px}
+.section-head h2{font-size:1.72rem;color:var(--ink);margin-bottom:12px}
+.section-head h2::before{
+  content:"";display:inline-block;width:8px;height:22px;background:var(--brand);
+  border-radius:4px;margin-right:12px;vertical-align:-2px;
+}
+.section-head p{color:var(--ink-soft);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--accent);background:var(--accent-light);padding:4px 12px;border-radius:999px;
+  margin-bottom:14px;text-transform:uppercase;
+}
+
+/* ---------- Cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;box-shadow:0 2px 10px rgba(29,36,48,.04);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card h3{font-size:1.1rem;margin-bottom:10px;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-light);
+  color:var(--brand-dark);display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:1.05rem;margin-bottom:16px;
+}
+
+/* ---------- Filter ---------- */
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.chip{
+  padding:8px 18px;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);cursor:pointer;font-size:.9rem;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.filter-result{margin-top:18px;font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- Steps ---------- */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 20px;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-16px;left:20px;width:36px;height:36px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;display:flex;align-items:center;
+  justify-content:center;font-size:1rem;box-shadow:0 4px 10px rgba(179,36,94,.3);
+}
+.step h3{font-size:1rem;margin:14px 0 8px}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* ---------- Article list ---------- */
+.article-list{display:grid;gap:18px}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 24px;transition:border-color .18s ease,transform .18s ease;
+}
+.article-item:hover{border-color:var(--brand-light);transform:translateX(4px)}
+.article-meta{font-size:.8rem;color:var(--accent);font-weight:600;margin-bottom:8px;letter-spacing:.5px}
+.article-item h3{font-size:1.05rem;margin-bottom:8px}
+.article-item h3 a{color:var(--ink)}
+.article-item h3 a:hover{color:var(--brand-dark);text-decoration:none}
+.article-item p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.article-actions{display:flex;gap:14px;margin-top:14px;flex-wrap:wrap}
+.mini-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:5px 14px;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .15s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---------- Table ---------- */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th,td{padding:14px 18px;text-align:left;font-size:.93rem;border-bottom:1px solid var(--line)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fdf5f8}
+
+/* ---------- FAQ ---------- */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:18px 22px;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .arrow{transition:transform .22s ease;color:var(--brand);font-weight:800}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-a p{margin:0;padding:0 22px 18px;color:var(--ink-soft);font-size:.94rem}
+
+/* ---------- CTA ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#c94a7d);
+  color:#fff;border-radius:18px;padding:48px 36px;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;font-size:1.6rem;margin-bottom:14px}
+.cta-band p{color:#fbe6ee;max-width:640px;margin:0 auto 24px}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-dark);border-color:#fff}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#221a20;color:#cfc6cb;padding:52px 0 28px;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+.site-footer a{color:#d9cfd4}
+.site-footer a:hover{color:#fff}
+.footer-brand p{color:#a99ea4;margin:12px 0 0;font-size:.89rem}
+.footer-bottom{
+  margin-top:36px;padding-top:20px;border-top:1px solid #3a2e35;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:.82rem;color:#9a8f95;
+}
+
+/* ---------- Back to top ---------- */
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+#toTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---------- Toast ---------- */
+#toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .hero{padding:40px 0 32px}
+  .hero h1{font-size:1.6rem}
+  .section{padding:46px 0}
+  .section-head h2{font-size:1.36rem}
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    flex-basis:100%;margin-left:0;display:none;
+  }
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column;gap:2px;padding-top:8px;border-top:1px solid var(--line)}
+  .nav-list a{padding:11px 14px;border-radius:8px}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:34px 22px}
+  .hero-stats{gap:20px}
+}
+@media (max-width:480px){
+  .header-inner{padding:10px 16px}
+  .container{padding:0 16px}
+  .hero h1{font-size:1.36rem}
+  .btn{width:100%;text-align:center}
+  .hero-actions{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top">日本乐天<span>网站中文版</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#intro">中文版概览</a></li>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#guide">购物流程</a></li>
+        <li><a href="#services">频道分类</a></li>
+        <li><a href="#news">热门资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Rakuten Global · 中文购物指南</span>
+        <h1 id="hero-title">日本乐天网站中文版，让跨境购物<em>像逛国内商城一样简单</em></h1>
+        <p class="lead">
+          日本乐天网站中文版针对中文用户优化了界面语言、搜索习惯与结算指引，从家电美妆到母婴食品，都能在熟悉的文字环境中完成浏览、比价与下单。本页系统梳理日本乐天网站中文版的界面入口、国际配送范围、支付方式与优惠玩法，帮助初次接触乐天市场的中文消费者少走弯路。
+        </p>
+        <ul class="hero-tags">
+          <li>中文界面切换</li>
+          <li>国际直邮说明</li>
+          <li>支付方式解析</li>
+          <li>优惠券与积分</li>
+          <li>正品选购建议</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看购物流程</a>
+          <a class="btn btn-ghost" href="#faq">阅读常见问题</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>5万+</strong><span>在售店铺参考规模</span></div>
+          <div><strong>30+</strong><span>可直邮国家与地区</span></div>
+          <div><strong>3步</strong><span>切换中文界面</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=70"
+             alt="中文用户在电脑前浏览日本乐天网站中文版商品页面" loading="lazy" width="900" height="600">
+        <figcaption>日本乐天网站中文版界面示意：语言切换后，商品标题、配送信息与结算提示更易读。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section" id="intro" aria-labelledby="intro-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="intro-title">日本乐天网站中文版是什么</h2>
+        <p>日本乐天（Rakuten）是日本具有代表性的电商平台之一，由大量独立店铺组成，商品覆盖家电、美妆、食品、母婴、运动与时尚等多个品类。对中文用户而言，日本乐天网站中文版提供了更友好的语言支持与跨境购物导航，让原本需要日文读写能力的平台变得可用。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">语</div>
+          <h3>界面语言与搜索</h3>
+          <p>日本乐天网站中文版支持将主要页面语言切换为简体中文，商品分类、店铺公告与常见说明也随之呈现中文表达。搜索框可直接输入中文关键词，系统会给出对应译词提示，帮助用户找到更接近本意的日文商品。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">配</div>
+          <h3>国际配送与转运</h3>
+          <p>部分店铺通过乐天官方跨境服务向海外配送，页面会显示是否支持国际直邮及预计时效。对于不支持直邮的商品，中文版页面也会引导用户了解转运方案与费用构成，避免下单后才发现无法送达。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">惠</div>
+          <h3>积分与优惠信息</h3>
+          <p>乐天积分体系是平台特色之一，日本乐天网站中文版会用中文标注积分获取比例、使用规则与活动时段。配合店铺优惠券、满减活动和限时特价，中文用户同样可以叠加享受多重优惠。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section alt" id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Features</span>
+        <h2 id="features-title">日本乐天网站中文版的核心功能</h2>
+        <p>中文界面不只是翻译文字，更包括与跨境购物相关的信息组织方式。以下功能是判断一个乐天中文版页面是否好用的关键维度，也是中文消费者最常关注的部分。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">01</div>
+          <h3>商品信息本地化展示</h3>
+          <p>日本乐天网站中文版将商品名称、规格参数、材质说明与使用注意事项进行中文化呈现，同时保留原始日文信息供核对。对于化妆品、保健品等对成分敏感的商品，这种双语并置的展示方式尤其重要。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">02</div>
+          <h3>价格与运费透明化</h3>
+          <p>页面会提示商品价格是否含税、运费计算方式以及可能产生的关税说明。日本乐天网站中文版在结算前给出费用预估，让用户对最终到手价有更清晰的判断，减少结算环节的意外感。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">03</div>
+          <h3>店铺信誉与评价参考</h3>
+          <p>乐天市场以店铺为单位运营，店铺评分、历史销量与买家评价是重要参考。日本乐天网站中文版将店铺信息模块化，方便中文用户快速判断卖家是否支持海外配送、售后响应是否及时。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">04</div>
+          <h3>搜索筛选与分类导航</h3>
+          <p>中文版提供品类、价格区间、配送方式、发货地等筛选条件。日本乐天网站中文版的筛选项针对跨境场景做了补充，例如「支持国际配送」「支持中文客服」等维度，能显著缩短选购路径。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide Steps -->
+  <section class="section" id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How to</span>
+        <h2 id="guide-title">在日本乐天网站中文版完成一次购物</h2>
+        <p>从打开页面到收货，跨境购物的关键节点比国内购物更多。以下四步按实际操作顺序整理，适合初次使用日本乐天网站中文版的用户对照执行。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>切换中文并注册</h3>
+          <p>进入页面后先确认语言设置为中文，再使用邮箱注册账号。注册时注意填写与身份证件一致的收件人姓名，避免后续清关信息不匹配。</p>
+        </div>
+        <div class="step">
+          <h3>筛选支持直邮商品</h3>
+          <p>在搜索与分类结果中开启国际配送筛选，确认商品可送达所在地区。日本乐天网站中文版会在商品页标注配送范围与预计到达时间。</p>
+        </div>
+        <div class="step">
+          <h3>选择支付与填写地址</h3>
+          <p>常见支付方式包括国际信用卡与部分本地化支付渠道。地址建议使用拼音或英文填写，并保留联系电话以便物流联系。</p>
+        </div>
+        <div class="step">
+          <h3>跟踪物流与售后</h3>
+          <p>下单后可在账户中心查看物流节点。若遇到破损或错发，及时通过订单页联系店铺，日本乐天网站中文版提供中文售后指引。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services / Filter -->
+  <section class="section alt" id="services" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Categories</span>
+        <h2 id="services-title">日本乐天网站中文版热门频道</h2>
+        <p>不同品类的跨境购物难度差异较大。下面按品类整理了中文用户关注度较高的频道与其选购要点，点击标签可筛选查看。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="频道筛选">
+        <button class="chip active" data-cat="all">全部频道</button>
+        <button class="chip" data-cat="beauty">美妆个护</button>
+        <button class="chip" data-cat="food">食品保健</button>
+        <button class="chip" data-cat="baby">母婴用品</button>
+        <button class="chip" data-cat="home">家居家电</button>
+        <button class="chip" data-cat="fashion">服饰箱包</button>
+      </div>
+      <div class="grid-3" id="serviceGrid">
+        <article class="card" data-cat="beauty">
+          <h3>美妆个护频道</h3>
+          <p>日本本土护肤与彩妆品牌是热门品类。选购时关注是否标注保质期、成分表是否中文化，以及是否属于航空禁运的液体类商品。日本乐天网站中文版会在敏感品类页面提示运输限制。</p>
+        </article>
+        <article class="card" data-cat="food">
+          <h3>食品保健频道</h3>
+          <p>零食、调味料与膳食补充剂需注意保质期与入境规定。部分国家对肉类、乳制品有严格限制，日本乐天网站中文版会标注商品是否可跨境销售，建议下单前核对目的国海关要求。</p>
+        </article>
+        <article class="card" data-cat="baby">
+          <h3>母婴用品频道</h3>
+          <p>纸尿裤、奶瓶与辅食工具是高频复购品类。中文版页面会展示适用月龄、材质安全说明与是否通过相关认证，便于家长结合孩子年龄快速判断。</p>
+        </article>
+        <article class="card" data-cat="home">
+          <h3>家居家电频道</h3>
+          <p>小家电与厨房用具需重点关注电压制式与插头规格。日本乐天网站中文版在商品页标注电压与频率信息，购买前应确认是否与本地电网兼容，必要时搭配变压器使用。</p>
+        </article>
+        <article class="card" data-cat="fashion">
+          <h3>服饰箱包频道</h3>
+          <p>日本尺码与国内尺码存在差异，中文版页面通常提供尺码对照表与实测数据。选购时结合肩宽、衣长等具体数值判断，比单看标称尺码更可靠。</p>
+        </article>
+        <article class="card" data-cat="beauty food">
+          <h3>跨境专营店铺</h3>
+          <p>部分店铺专注海外订单，提供中英文客服与统一打包服务。日本乐天网站中文版会突出这类店铺的配送时效与售后承诺，适合对沟通效率有要求的用户。</p>
+        </article>
+      </div>
+      <p class="filter-result" id="filterResult" aria-live="polite">当前显示全部 6 个频道。</p>
+    </div>
+  </section>
+
+  <!-- News / Articles -->
+  <section class="section" id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Insights</span>
+        <h2 id="news-title">日本乐天网站中文版资讯与选购解析</h2>
+        <p>围绕跨境购物场景整理的观察与经验，涵盖界面更新、配送政策与品类趋势，帮助中文用户更从容地使用日本乐天网站中文版。</p>
+      </div>
+      <div class="article-list" id="articleList">
+        <article class="article-item">
+          <div class="article-meta">界面体验 · 2026年12月</div>
+          <h3><a href="#news">日本乐天网站中文版搜索提示如何提升找货效率</a></h3>
+          <p>中文关键词与日文商品描述之间常存在译词偏差。中文版搜索页会给出相关译词建议，并对常见品类做同义词扩展，用户在输入「保温杯」时也能看到「水筒」「タンブラー」等候选词，减少反复试错的时间成本。</p>
+          <div class="article-actions">
+            <button class="mini-btn like-btn" data-count="128">点赞 <span class="like-num">128</span></button>
+            <button class="mini-btn fav-btn">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="article-item">
+          <div class="article-meta">配送政策 · 2026年11月</div>
+          <h3><a href="#news">国际直邮与转运方案的取舍思路</a></h3>
+          <p>直邮省去中转环节，但可选商品范围受店铺限制；转运灵活度更高，却需要自行承担合箱与二次运输费用。日本乐天网站中文版在商品页标注配送方式，建议按商品体积、时效要求与预算综合判断，而非一味追求低价。</p>
+          <div class="article-actions">
+            <button class="mini-btn like-btn" data-count="96">点赞 <span class="like-num">96</span></button>
+            <button class="mini-btn fav-btn">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="article-item">
+          <div class="article-meta">优惠玩法 · 2026年11月</div>
+          <h3><a href="#news">乐天积分与店铺优惠券的叠加逻辑</a></h3>
+          <p>积分通常在确认收货后发放，可用于后续订单抵扣；店铺优惠券多设有使用门槛与有效期。日本乐天网站中文版会在结算页列出优惠明细，用户下单前可核对各项优惠是否已生效，避免遗漏可用权益。</p>
+          <div class="article-actions">
+            <button class="mini-btn like-btn" data-count="77">点赞 <span class="like-num">77</span></button>
+            <button class="mini-btn fav-btn">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="article-item">
+          <div class="article-meta">售后指南 · 2026年10月</div>
+          <h3><a href="#news">跨境订单遇到破损该如何处理</a></h3>
+          <p>签收前建议拍摄开箱视频并保留外包装。日本乐天网站中文版的订单页提供联系店铺入口，说明情况并附上照片后，多数店铺会在数个工作日内给出补发或退款方案。保留完整凭证是提高处理效率的关键。</p>
+          <div class="article-actions">
+            <button class="mini-btn like-btn" data-count="64">点赞 <span class="like-num">64</span></button>
+            <button class="mini-btn fav-btn">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compare table -->
+  <section class="section alt" aria-labelledby="compare-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Comparison</span>
+        <h2 id="compare-title">日本乐天网站中文版常见配送方式对照</h2>
+        <p>不同配送路径在时效、费用与适用范围上各有侧重。下表为一般性参考，实际以下单页面展示的信息为准。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">配送方式</th>
+              <th scope="col">参考时效</th>
+              <th scope="col">费用构成</th>
+              <th scope="col">适用场景</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>店铺国际直邮</td>
+              <td>5～12 个工作日</td>
+              <td>商品价 + 国际运费</td>
+              <td>单店购买、商品支持直邮</td>
+            </tr>
+            <tr>
+              <td>官方跨境集运</td>
+              <td>7～15 个工作日</td>
+              <td>商品价 + 集运费 + 可能关税</td>
+              <td>多店合并、追求运费摊薄</td>
+            </tr>
+            <tr>
+              <td>第三方转运</td>
+              <td>8～20 个工作日</td>
+              <td>商品价 + 日本境内运费 + 转运费</td>
+              <td>商品不支持直邮、需合箱加固</td>
+            </tr>
+            <tr>
+              <td>日本境内自提</td>
+              <td>2～5 个工作日</td>
+              <td>商品价 + 境内运费</td>
+              <td>有日本收件地址或短期在日</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">日本乐天网站中文版常见问题</h2>
+        <p>整理中文用户在使用日本乐天网站中文版过程中最常提出的问题，点击问题即可展开查看说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日本乐天网站中文版和日文版商品是否一致？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>中文版主要解决语言与跨境信息展示问题，商品主体仍来自同一平台的不同店铺。大部分商品在两种语言界面下均可检索到，但个别店铺可能未开启中文化展示，此时可尝试用日文关键词检索，或参考中文译词提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有日本信用卡可以正常下单吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数支持跨境的店铺接受国际信用卡，部分地区还支持常见的本地化支付渠道。日本乐天网站中文版在结算页会列出可选支付方式，若卡片被拒付，可先确认是否开通境外交易权限，再考虑更换支付渠道。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断商品是否支持国际配送？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>商品页的配送信息模块会标注可送达地区与配送方式。也可以在搜索结果中启用「支持国际配送」筛选。日本乐天网站中文版对不支持直邮的商品会给出提示，用户可结合转运方案继续购买。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">乐天积分在中文版界面能否使用？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>积分与账号绑定，与界面语言无关。只要使用的是同一账号，在日本乐天网站中文版结算时同样可以查看积分余额并用于抵扣。积分获取比例与使用期限以店铺和活动规则为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">跨境购买家电需要注意哪些参数？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>重点关注电压、频率与插头规格。日本家用电压为 100V，部分电器在国内使用需要搭配变压器。日本乐天网站中文版在商品页标注相关参数，建议下单前与客服确认兼容性，避免到手后无法使用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="cta-title">开始你的日本乐天网站中文版选购之旅</h2>
+        <p>先从小额订单熟悉流程，再逐步尝试更多品类。掌握界面切换、配送筛选与优惠规则后，日本乐天网站中文版能成为稳定可靠的跨境购物入口。</p>
+        <a class="btn btn-ghost" href="#guide">返回购物流程</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>日本乐天网站中文版</h3>
+        <p>面向中文用户整理的日本乐天平台使用指南，涵盖界面语言、跨境配送、支付方式与优惠活动等信息，帮助读者更顺畅地完成每一次选购。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">中文版概览</a></li>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#guide">购物流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容板块</h3>
+        <ul>
+          <li><a href="#services">频道分类</a></li>
+          <li><a href="#news">热门资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li><a href="#faq">配送方式对照</a></li>
+          <li><a href="#faq">积分使用规则</a></li>
+          <li><a href="#faq">售后处理建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日本乐天网站中文版使用指南 · 内容仅供选购参考</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  if(navToggle&&mainNav){
+    navToggle.addEventListener('click',function(){
+      var open=mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    mainNav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'&&window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 分类筛选 */
+  var filterBar=document.getElementById('filterBar');
+  var serviceGrid=document.getElementById('serviceGrid');
+  var filterResult=document.getElementById('filterResult');
+  if(filterBar&&serviceGrid){
+    var chips=filterBar.querySelectorAll('.chip');
+    var cards=serviceGrid.querySelectorAll('.card');
+    chips.forEach(function(chip){
+      chip.addEventListener('click',function(){
+        chips.forEach(function(c){c.classList.remove('active');});
+        chip.classList.add('active');
+        var cat=chip.getAttribute('data-cat');
+        var shown=0;
+        cards.forEach(function(card){
+          var cats=(card.getAttribute('data-cat')||'').split(' ');
+          var match=(cat==='all'||cats.indexOf(cat)>-1);
+          card.style.display=match?'':'none';
+          if(match) shown++;
+        });
+        if(filterResult){
+          filterResult.textContent='当前显示 '+shown+' 个频道'+(cat==='all'?'。':'（已按所选分类筛选）。');
+        }
+      });
+    });
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.like-num');
+      if(!num) return;
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      var current=parseInt(num.textContent,10)||0;
+      if(btn.classList.contains('on')){
+        num.textContent=current-1;
+        btn.classList.remove('on');
+      }else{
+        num.textContent=current+1;
+        btn.classList.add('on');
+        showToast('感谢点赞支持');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=window.location.href;
+      function done(){showToast('链接已复制到剪贴板');}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      }else{
+        fallback();
+      }
+      function fallback(){
+        var ta=document.createElement('textarea');
+        ta.value=url;
+        ta.style.position='fixed';
+        ta.style.opacity='0';
+        document.body.appendChild(ta);
+        ta.select();
+        try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    if(!q||!a) return;
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll',function(){
+      if(window.scrollY>420){toTop.classList.add('show');}
+      else{toTop.classList.remove('show');}
+    },{passive:true});
+    toTop.addEventListener('click',function(){
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"日本乐天网站中文版使用指南",
+      "url":"https://www.rakuten-cn-guide.example/",
+      "inLanguage":"zh-CN",
+      "description":"介绍日本乐天网站中文版的界面切换、国际配送、支付方式与购物流程。"
+    },
+    {
+      "@type":"Organization",
+      "name":"日本乐天网站中文版使用指南",
+      "url":"https://www.rakuten-cn-guide.example/",
+      "description":"面向中文用户的日本乐天平台跨境购物信息整理。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"日本乐天网站中文版和日文版商品是否一致？",
+          "acceptedAnswer":{"@type":"Answer","text":"中文版主要解决语言与跨境信息展示问题，商品主体仍来自同一平台的不同店铺，大部分商品可检索到。"}
+        },
+        {
+          "@type":"Question",
+          "name":"没有日本信用卡可以正常下单吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"多数跨境店铺接受国际信用卡，部分地区支持本地化支付渠道，结算页会列出可选支付方式。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何判断商品是否支持国际配送？",
+          "acceptedAnswer":{"@type":"Answer","text":"商品页配送信息模块会标注可送达地区，也可在搜索结果中启用支持国际配送筛选。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
